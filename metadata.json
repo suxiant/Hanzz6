@@ -1,0 +1,6 @@
+{
+  "name": "HanziFlash",
+  "description": "Minimalist Mandarin Chinese speed-reading trainer with RSVP focus, glance fade, audio shadowing, and AI-powered sentence generation and comprehension quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
